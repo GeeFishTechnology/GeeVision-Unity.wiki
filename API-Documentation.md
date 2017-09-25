@@ -4,5 +4,8 @@
 
 # Interfaces
 
-[OnReceiveFrame](www.baidu.com)
-[OnReceiveInstance](www.baidu.com)
+[OnReceiveFrame](OnReceiveFrame)
+
+[OnReceiveInstance](OnReceiveInstance)
+
+[OnReceiveRealTimeTrack](OnReceiveRealTimeTrack)
