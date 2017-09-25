@@ -3,9 +3,7 @@
 # Initialization
 
 # Interfaces
-
-[OnReceiveFrame](OnReceiveFrame)
-
-[OnReceiveInstance](OnReceiveInstance)
-
-[OnReceiveRealTimeTrack](OnReceiveRealTimeTrack)
+* [OnReceiveFrame](OnReceiveFrame)
+* [OnReceiveInstance](OnReceiveInstance)
+* [OnReceiveRealTimeTrack](OnReceiveRealTimeTrack)
+* [OnReceiveStaticGesture](OnReceiveStaticGesture)
