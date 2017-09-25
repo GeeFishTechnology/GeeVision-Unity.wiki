@@ -1,7 +1,7 @@
 # Overview
 
 # Initialization
-* [Getting Started](Getting Started)
+* [Getting-Started](Getting-Started)
 # Interfaces
 * [OnReceiveFrame](OnReceiveFrame)
 * [OnReceiveInstance](OnReceiveInstance)
