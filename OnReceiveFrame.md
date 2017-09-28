@@ -1,1 +1,3 @@
-OnReceiveFrame
+`
+OnReceiveFrame(int type, FrameInfo frameInfo);
+`
