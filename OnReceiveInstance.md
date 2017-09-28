@@ -1,4 +1,5 @@
 `
-OnReceiveInstance(int whichHand, int type, float confidence);
+OnReceiveInstant(int whichHand, int type, float confidence);
 `
-OnReceiveInstance
+
+#### whichHand: 
